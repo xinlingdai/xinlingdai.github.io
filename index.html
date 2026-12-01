@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Xinling Dai — AI &amp; Distributed Systems Portfolio</title>
+  <meta name="description" content="Personal portfolio of Xinling Dai, BEng student in Artificial Intelligence at XJTLU Entrepreneur College (Taicang). Projects in distributed computing, computer networks and machine learning." />
+  <meta name="author" content="Xinling Dai" />
+  <meta property="og:title" content="Xinling Dai — AI & Distributed Systems Portfolio" />
+  <meta property="og:description" content="Coursework and projects in socket programming, MapReduce, Apache Spark and machine learning." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">XD</span>
+        <span class="brand-text">Xinling Dai</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Switch colour theme">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/>
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ---------------------------------------------------------------- hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">BEng Artificial Intelligence · XJTLU</p>
+          <h1>Building reliable systems<br /><span class="accent">from sockets to Spark.</span></h1>
+          <p class="lede">
+            I am <strong>Xinling Dai</strong>, a student at the Academy of Artificial
+            Intelligence and Advanced Technology, Xi&rsquo;an Jiaotong-Liverpool
+            University. I like problems that sit between the network stack and the
+            model: streaming protocols, distributed data processing and applied
+            machine learning.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <dl class="stat-row">
+            <div><dt>5</dt><dd>coursework systems</dd></div>
+            <div><dt>2</dt><dd>transports compared</dd></div>
+            <div><dt>3</dt><dd>ML models evaluated</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar"><span></span><span></span><span></span></div>
+            <pre><code><span class="c-prompt">$</span> python udp_client.py --port 5002
+<span class="c-dim">[udp-client]</span> 600 frames in 20.4 s
+<span class="c-dim">[udp-client]</span> latency p95 = 34.3 ms
+<span class="c-dim">[udp-client]</span> jitter     = 1.96 ms
+<span class="c-prompt">$</span> spark-submit wordcount_spark.py
+<span class="c-dim">[spark]</span> 15,843 distinct words
+<span class="c-ok">✔ all checks passed</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------------- about -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div class="reveal">
+          <h2><span class="section-index">01</span> About me</h2>
+          <p>
+            My interests started with a simple question: what actually happens between
+            pressing <em>play</em> and seeing a frame? That question turned into a
+            socket-programming project comparing TCP and UDP for video streaming, and
+            from there into distributed word counting with Hadoop and Spark, and a
+            full Spark MLlib classification pipeline.
+          </p>
+          <p>
+            I care about measurement rather than assumption. Every claim on this site
+            is backed by a run I performed, a log I kept and a chart I generated from
+            the raw measurements.
+          </p>
+        </div>
+        <ul class="fact-list reveal">
+          <li><span>University</span><strong>XJTLU, Taicang</strong></li>
+          <li><span>Programme</span><strong>BEng Artificial Intelligence</strong></li>
+          <li><span>Focus</span><strong>Distributed systems · ML</strong></li>
+          <li><span>Tools</span><strong>Python · Java · Spark · Hadoop</strong></li>
+          <li><span>Languages</span><strong>Chinese · English</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------- skills -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2 class="reveal"><span class="section-index">02</span> Skills</h2>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <h3>Networking</h3>
+            <p>TCP/UDP sockets, application framing, NACK/ARQ, jitter buffers, Wireshark and tshark analysis, DNS/TLS.</p>
+            <div class="meter" role="img" aria-label="Comfort level 85 percent"><span style="--value:85%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Distributed data</h3>
+            <p>Hadoop MapReduce, HDFS concepts, Spark RDD and DataFrame APIs, shuffle behaviour, benchmarking.</p>
+            <div class="meter" role="img" aria-label="Comfort level 80 percent"><span style="--value:80%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Machine learning</h3>
+            <p>Spark MLlib pipelines, feature engineering, cross-validation, ROC/PR analysis, threshold tuning.</p>
+            <div class="meter" role="img" aria-label="Comfort level 78 percent"><span style="--value:78%"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Engineering</h3>
+            <p>Python, Java, Git, reproducible experiments, unit testing, technical writing and data visualisation.</p>
+            <div class="meter" role="img" aria-label="Comfort level 82 percent"><span style="--value:82%"></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------ projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="reveal"><span class="section-index">03</span> Selected projects</h2>
+        <p class="section-lede reveal">Five systems built for CSI205TC Networking and Distributed Computing.</p>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-top"><span class="tag">Networks</span><span class="project-num">01</span></div>
+            <h3>TCP vs UDP video streaming</h3>
+            <p>Frame-level streaming over both transports with a custom wire protocol, NACK recovery, jitter buffer and a lossy-link emulator; compared on throughput, latency, jitter and PSNR.</p>
+            <ul class="chip-list"><li>Python</li><li>sockets</li><li>Wireshark</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="tag">Web</span><span class="project-num">02</span></div>
+            <h3>This portfolio &amp; its network analysis</h3>
+            <p>Static site deployed with GitHub Pages, then profiled end to end: DNS resolution, IP addressing, ping latency, traceroute path and the HTTP/TLS exchange captured in Wireshark.</p>
+            <ul class="chip-list"><li>HTML/CSS/JS</li><li>GitHub Pages</li><li>DNS/TLS</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="tag">Distributed</span><span class="project-num">03</span></div>
+            <h3>MapReduce from scratch</h3>
+            <p>A dependency-free MapReduce engine with splits, combiners, hash partitioning and a process-pool map stage, validated against a sequential reference counter.</p>
+            <ul class="chip-list"><li>Python</li><li>multiprocessing</li><li>MapReduce</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="tag">Big data</span><span class="project-num">04</span></div>
+            <h3>Word count: Hadoop vs Spark</h3>
+            <p>The same corpus processed by a native Hadoop MapReduce job and by Spark RDD/SQL jobs, with wall-clock and job-time benchmarks across 1, 10 and 50 MB inputs.</p>
+            <ul class="chip-list"><li>Hadoop</li><li>Spark</li><li>Java</li></ul>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top"><span class="tag">ML</span><span class="project-num">05</span></div>
+            <h3>Income prediction with Spark MLlib</h3>
+            <p>End-to-end pipeline on the UCI Adult dataset: cleaning, one-hot encoding, scaling, cross-validated logistic regression, random forest and gradient boosting, evaluated with ROC/PR and confusion matrices.</p>
+            <ul class="chip-list"><li>Spark MLlib</li><li>Pipelines</li><li>Evaluation</li></ul>
+          </article>
+
+          <article class="project-card reveal highlight">
+            <div class="project-top"><span class="tag">Open</span><span class="project-num">+</span></div>
+            <h3>What I am learning next</h3>
+            <p>Stream processing with structured streaming, fault-tolerant state and model serving. Always happy to compare notes with people who measure twice and ship once.</p>
+            <ul class="chip-list"><li>Kafka</li><li>Streaming</li><li>MLOps</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------------- contact -->
+    <section class="section alt" id="contact">
+      <div class="container contact-box reveal">
+        <h2><span class="section-index">04</span> Get in touch</h2>
+        <p>Open to internships, research assistantships and interesting side projects in distributed systems or applied ML.</p>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:3334878566@qq.com">Email me</a>
+          <a class="button ghost" href="https://github.com/" target="_blank" rel="noopener">github.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year">2026</span> Xinling Dai · Built with plain HTML, CSS and JavaScript.</p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
